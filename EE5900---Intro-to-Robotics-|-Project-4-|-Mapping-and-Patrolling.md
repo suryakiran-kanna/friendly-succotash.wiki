@@ -21,6 +21,9 @@ Project 4: Mapping and Patrolling
 * Use rosbag to record laserscan (/scan) and /tf topics during a single patrol.
 * Play the patrol sequence back while running gmapping
 * In your presentation compare the new map to your randomly produced map.
+
+***
+
 ## Instructions to run
 * Clone repository `git clone https://github.com/suryakiran-kanna/friendly-succotash.git`
 * `cd friendly-succotash/lab_four_ws/`
