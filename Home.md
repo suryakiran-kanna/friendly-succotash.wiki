@@ -30,6 +30,7 @@ Project 4: Mapping and Patrolling
 * `catkin_make`
 * `source devel/setup.bash`
 * `roslaunch patrolling lab_four_patrol.launch`    
+
 ### Replay
 * `cd friendly-succotash/lab_four_ws/`
 * `source devel/setup.bash`
