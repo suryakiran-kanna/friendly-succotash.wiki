@@ -1,6 +1,5 @@
 # EE5900 - Introduction to Robotics
-Prof: Jeremy Bos
-
+Prof: Jeremy Bos   
 Project 4: Mapping and Patrolling
 
 ***
